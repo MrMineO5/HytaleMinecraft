@@ -1,0 +1,12 @@
+Group {
+  Padding: (Top: 9, Left: 9, Right: 9, Bottom: 9);
+  Anchor: (Width: 60, Height: 60);
+
+  Group {
+    Anchor: (Top: -14, Left: -15, Width: 73, Height: 69);
+    Background: (TexturePath: "Image/hotbar_selection.png");
+  }
+  ItemIcon #Slot {
+    Anchor: (Width: 42, Height: 42);
+  }
+}

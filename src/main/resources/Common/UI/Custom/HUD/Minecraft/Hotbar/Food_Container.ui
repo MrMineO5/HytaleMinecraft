@@ -1,0 +1,10 @@
+Group {
+  Group {
+    Anchor: (Width: 27, Height: 27, Left: -3);
+    Background: (TexturePath: "Image/food_container.png");
+
+    Group #Bar {
+      Anchor: (Width: 27, Height: 27, Left: 0, Top: 0);
+    }
+  }
+}

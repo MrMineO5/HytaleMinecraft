@@ -1,0 +1,22 @@
+Group {
+  Group #Hotbar {
+    Anchor: (Height: 66, Width: 546, Bottom: 0);
+    Background: (TexturePath: "Image/hotbar.png");
+    Padding: (Full: 3);
+    LayoutMode: Left;
+  }
+
+  Group {
+    Anchor: (Width: 546, Height: 33, Bottom: 70);
+
+    Group #HealthBar {
+      Anchor: (Left: 0);
+      LayoutMode: Left;
+    }
+
+    Group #FoodBar {
+      Anchor: (Right: 0);
+      LayoutMode: Right;
+    }
+  }
+}

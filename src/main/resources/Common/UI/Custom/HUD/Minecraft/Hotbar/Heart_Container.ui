@@ -1,0 +1,10 @@
+Group {
+  Group {
+    Anchor: (Width: 27, Height: 27, Left: -3);
+    Background: (TexturePath: "Image/heart_container.png");
+
+    Group #Heart {
+      Anchor: (Width: 27, Height: 27, Left: 0, Top: 0);
+    }
+  }
+}

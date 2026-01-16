@@ -1,0 +1,15 @@
+{
+  "Group": "UltraDev",
+  "Name": "HytaleMinecraft",
+  "Version": "1.0.0",
+  "Main": "app.ultradev.hytaleminecraft.Plugin",
+  "Description": "",
+  "Authors": [],
+  "Website": "",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "LoadBefore": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": true,
+  "SubPlugins": []
+}
